@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "id": "tincore_example",
+  "version": "${version}",
+  "name": "tincore_example",
+  "description": "A library for the tin mod ecosystem. Also known for my mods mostly",
+  "authors": [
+    "randomusert"
+  ],
+  "contact": {
+    "homepage": "https://randomusert-s-mods.github.io/web/"
+  },
+  "license": "MIT",
+  "icon": "assets/tincore_example/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "io.github.randomusert.mods.tincore_example.fabric.Tincore_exampleFabric"
+    ],
+    "client": [
+      "io.github.randomusert.mods.tincore_example.fabric.client.Tincore_exampleFabricClient"
+    ]
+  },
+  "mixins": [
+    "tincore_example.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.18.5",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "architectury": ">=13.0.8",
+    "fabric-api": "*"
+  },
+  "suggests": {
+    "another-mod": "*"
+  }
+}

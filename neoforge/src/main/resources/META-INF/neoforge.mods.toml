@@ -1,0 +1,45 @@
+modLoader = "javafml"
+loaderVersion = "[2,)"
+#issueTrackerURL = ""
+license = "MIT"
+
+[[mods]]
+modId = "tincore_example"
+version = "${version}"
+displayName = "tincore_example"
+authors = "randomusert"
+description = '''
+A library for the tin mod ecosystem. Also known for my mods mostly
+'''
+#logoFile = ""
+
+[[dependencies.tincore_example]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.tincore_example]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.tincore_example]]
+modId = "architectury"
+type = "required"
+versionRange = "[13.0.8,)"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.tincore_example]]
+modId = "tincore"
+type = "required"
+versionRange = "[0.1,)"
+ordering = "AFTER"
+side = "BOTH"
+
+[[mixins]]
+config = "tincore_example.mixins.json"
